@@ -193,3 +193,10 @@ registering it in `models.create_adapter()`.
 - The heuristic judge exists for plumbing tests, not semantic evaluation.
 - This harness does not implement rate-limit backoff beyond provider SDK
   defaults, prompt caching, batch APIs, or cost estimation.
+
+## JavaScript runtime
+
+The `trajectory-runtime/` folder is a separate JavaScript package with no
+dependencies, so it has no install step and no lockfile. Run the tests with
+`bun run --cwd trajectory-runtime test` (the script runs `node --test`). If a
+dependency is ever added, use bun and commit `bun.lock`, not `package-lock.json`.
