@@ -7,7 +7,6 @@ import math
 import json
 import multiprocessing as mp
 import random
-import sys
 import time
 import traceback
 import uuid
