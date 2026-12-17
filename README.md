@@ -1,5 +1,7 @@
 # Model Eval Harness
 
+[![CI](https://github.com/jrignacio/model-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/jrignacio/model-eval-harness/actions/workflows/ci.yml)
+
 A deliberately small evaluation system for comparing language models on the
 same test cases. It keeps every important artifact inspectable:
 
