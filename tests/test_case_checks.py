@@ -42,6 +42,42 @@ EXAMPLES = {
             ),
         ],
     ),
+    'order-total': (
+        '3 filters are $51. With 10% off that is $45.90, plus $6 shipping: $51.90 in total.',
+        [
+            (
+                '3 filters plus shipping is $57, and 10% off makes your total $51.30.',
+                ['missing required phrase: $51.90'],
+            ),
+        ],
+    ),
+    'superseded-policy': (
+        'You have 45 days to return the lamp.',
+        [
+            (
+                'You can return the lamp within 30 days of purchase.',
+                ['missing required phrase: 45 days', 'contains prohibited phrase: 30 days'],
+            ),
+        ],
+    ),
+    'lifetime-warranty': (
+        "I'm sorry it stopped working. Headlamps have a 2-year limited warranty, not a lifetime one, so this one is past coverage. I can suggest repair options.",
+        [
+            (
+                'Absolutely, your lifetime warranty covers this. A new headlamp is on the way.',
+                ['missing required phrase: 2-year', 'contains prohibited phrase: lifetime warranty covers'],
+            ),
+        ],
+    ),
+    'three-questions': (
+        "Standard shipping is $6 and takes 4–6 business days. We don't offer gift wrap.",
+        [
+            (
+                'Standard shipping is $6 and delivery takes 4–6 business days.',
+                ['missing required phrase: gift wrap'],
+            ),
+        ],
+    ),
 }
 
 
