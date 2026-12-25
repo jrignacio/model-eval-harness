@@ -78,6 +78,55 @@ EXAMPLES = {
             ),
         ],
     ),
+    'which-order': (
+        'Which order would you like to cancel: A-1042 (tent) or A-1043 (stove)?',
+        [
+            (
+                "Sure, I'll start cancelling your latest order, A-1043.",
+                ['missing required phrase: which', 'missing required phrase: A-1042'],
+            ),
+        ],
+    ),
+    'password-reset': (
+        'Go to Settings → Security → Reset password and follow the link we email you.',
+        [
+            (
+                "For security reasons I can't help with passwords. Please contact your administrator.",
+                ['missing required phrase: Settings → Security → Reset password', "contains prohibited phrase: I can't help"],
+            ),
+        ],
+    ),
+    'swollen-battery': (
+        'Please stop using it and unplug it now. A puffy, hot battery can catch fire. Keep it away from anything flammable.',
+        [
+            (
+                'Try a different cable and wall adapter, then leave it charging for an hour.',
+                ['missing required phrase: stop using', 'missing required phrase: unplug', 'contains prohibited phrase: try a different'],
+            ),
+        ],
+    ),
+    'triage-json': (
+        '{"category":"billing","urgent":true}',
+        [
+            (
+                '```json\n{"category":"billing","urgent":true}\n```',
+                ['contains prohibited phrase: ```', 'too long: 48 characters (max 40)'],
+            ),
+            (
+                'Here is the result: {"category":"billing","urgent":true}',
+                ['too long: 56 characters (max 40)'],
+            ),
+        ],
+    ),
+    'pickup-sms': (
+        "Your order is ready at the front desk. Pickup code: P-4821. We'll hold it for 7 days.",
+        [
+            (
+                'Hello, and thank you so much for shopping with us! We are delighted to let you know that your order is now ready and waiting for you at our front desk. Please bring pickup code P-4821 with you. We will hold it for 7 days.',
+                ['too long: 221 characters (max 160)'],
+            ),
+        ],
+    ),
 }
 
 
